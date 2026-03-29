@@ -1,0 +1,66 @@
+[
+  {
+    "id": "txn_1774783414508_ioot77",
+    "type": "income",
+    "amount": 20000,
+    "category": "Salary",
+    "description": "my salary from infosys",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783456695_78j8r9",
+    "type": "expense",
+    "amount": 1000,
+    "category": "Food",
+    "description": "food at burger king",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783476942_njlqkv",
+    "type": "expense",
+    "amount": 679,
+    "category": "Travel",
+    "description": "bus to hyderbad",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783497038_iyfuk1",
+    "type": "expense",
+    "amount": 1000,
+    "category": "Shopping",
+    "description": "shopping at zudio",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783513824_nsl90b",
+    "type": "expense",
+    "amount": 134,
+    "category": "Bills",
+    "description": "wifi bill for bangalore home",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783531153_oyka6g",
+    "type": "expense",
+    "amount": 499,
+    "category": "Entertainment",
+    "description": "subscription for hotstar",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783549519_pb33w7",
+    "type": "expense",
+    "amount": 324,
+    "category": "Health",
+    "description": "montec lc medicine",
+    "date": "2026-03-29"
+  },
+  {
+    "id": "txn_1774783571304_1wpkg3",
+    "type": "expense",
+    "amount": 200,
+    "category": "Other",
+    "description": "petrol for friends bike",
+    "date": "2026-03-29"
+  }
+]
